@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Creat new account</title>
+    <link rel="stylesheet" href="fast.css">
+    <form action="emailvery.html">
+</head>
+<body>
+
+    <div class="Create">
+        <h1> Create New Account</h1>
+        
+        <div class="row">
+
+        <div class="First">
+        <input type="text" oninput="this.value=this.value.replace(/[^a-zA-Z]/g,'')" required>
+        <label>First Name</label>
+        </div>
+        <div class="First">
+        <input type="text" oninput="this.value=this.value.replace(/[^a-zA-Z]/g,'')" required>
+        <label> Last Name</label>
+        </div>
+        </div>
+
+        <div class="row">
+            
+        <div class=" First">
+        <input type="email" required>
+        <label> Email</label>
+        </div>
+        <div class="First">
+        <input type="text" 
+         oninput="this.value=this.value.replace(/[^0-9]/g,'')"
+         maxlength="10"
+         minlength="10"
+         pattern="[0-9]{10}"
+         required>
+        <label>Phon Number</label>
+        </div>
+        </div>
+
+    
+
+     <button>Next</button>
+        
+    </div>
+</body>
+</form>
+</html>
